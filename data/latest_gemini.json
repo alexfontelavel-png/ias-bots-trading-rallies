@@ -1,9 +1,9 @@
 {
-  "fecha": "2026-12-15",
+  "fecha": "2026-12-16",
   "ia": "gemini",
   "modelo": "gemini-2.5-flash",
-  "valor_cartera": 23099.58,
-  "rentabilidad_pct": 15.5,
+  "valor_cartera": 23103.29,
+  "rentabilidad_pct": 15.52,
   "cash": 64.55000000000155,
   "posiciones": {
     "AAPL": {
@@ -69,7 +69,7 @@
       "justificacion": "MRK es una compañía farmacéutica líder que ha mostrado un fuerte impulso hoy (+2.56%) en un sector de salud que se presenta robusto y defensivo ante la incertidumbre global. La compra de 3 acciones por un valor de 385.98€ utiliza una parte significativa del cash disponible, añade una nueva posición de calidad y mejora la diversificación de la cartera, especialmente en el sector de salud, sin exceder los límites de ponderación de la cartera ni el cash disponible. Esta adición refuerza la resiliencia del portfolio."
     }
   ],
-  "razonamiento": "Error: 402 RESOURCE_EXHAUSTED. {'error': {'code': 402, 'message': 'Your prepayment credits are depleted. Please go to AI Studio at https://aistudio.google.com/projects to manage your project and billing. Learn more at https://aistudio.google.com/docs/billing#prepay. ', 'status': 'RESOURCE_EXHAUSTED'}}",
+  "razonamiento": "Error: 402 RESOURCE_EXHAUSTED. {'error': {'code': 402, 'message': 'Your prepayment credits are depleted. Please go to AI Studio at https://aistudio.google.com/projects to manage your project and billing. Adding funds can also move you to a higher tier with higher rate limits. See your progress at https://aistudio.google.com/billing. For billing questions, contact Cloud Billing support. Learn more at https://aistudio.google.com/docs/billing#prepay. ', 'status': 'RESOURCE_EXHAUSTED'}}",
   "noticias_clave": [],
   "perspectiva": "",
   "resumen_cartera": "",
@@ -77,24 +77,20 @@
   "operaciones": [],
   "indices": {
     "S&P 500": {
-      "valor": 6979.3,
-      "cambio_pct": -0.08
-    },
-    "NASDAQ": {
-      "valor": 23400.93,
-      "cambio_pct": 0.4
+      "valor": 6984.58,
+      "cambio_pct": -1.15
     },
     "EuroStoxx": {
-      "valor": 6031.0,
-      "cambio_pct": -0.73
+      "valor": 5983.71,
+      "cambio_pct": -1.51
     },
     "KOSPI": {
-      "valor": 5131.24,
-      "cambio_pct": 1.32
+      "valor": 5039.69,
+      "cambio_pct": -1.78
     },
     "Nikkei": {
-      "valor": 58683.56,
-      "cambio_pct": 1.94
+      "valor": 58033.11,
+      "cambio_pct": -1.11
     }
   },
   "valor_historico": [
@@ -707,6 +703,11 @@
       "fecha": "2026-12-15",
       "valor": 23099.58,
       "rentabilidad_pct": 15.5
+    },
+    {
+      "fecha": "2026-12-16",
+      "valor": 23103.29,
+      "rentabilidad_pct": 15.52
     }
   ]
 }
