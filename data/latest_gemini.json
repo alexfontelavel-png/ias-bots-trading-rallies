@@ -1,5 +1,5 @@
 {
-  "fecha": "2026-12-25",
+  "fecha": "2026-12-26",
   "ia": "gemini",
   "modelo": "gemini-2.5-flash",
   "valor_cartera": 24033.01,
@@ -89,12 +89,12 @@
       "cambio_pct": 0.25
     },
     "KOSPI": {
-      "valor": 5223.44,
-      "cambio_pct": 0.97
+      "valor": 5246.43,
+      "cambio_pct": 0.44
     },
     "Nikkei": {
-      "valor": 60443.24,
-      "cambio_pct": 0.41
+      "valor": 60615.39,
+      "cambio_pct": 0.7
     }
   },
   "valor_historico": [
@@ -745,6 +745,11 @@
     },
     {
       "fecha": "2026-12-25",
+      "valor": 24033.01,
+      "rentabilidad_pct": 20.17
+    },
+    {
+      "fecha": "2026-12-26",
       "valor": 24033.01,
       "rentabilidad_pct": 20.17
     }
