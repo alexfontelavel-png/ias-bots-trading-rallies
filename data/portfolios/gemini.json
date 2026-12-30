@@ -725,6 +725,11 @@
       "fecha": "2026-12-29",
       "valor": 24092.12,
       "rentabilidad_pct": 20.46
+    },
+    {
+      "fecha": "2026-12-30",
+      "valor": 24092.12,
+      "rentabilidad_pct": 20.46
     }
   ]
 }
