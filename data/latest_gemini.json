@@ -1,9 +1,9 @@
 {
-  "fecha": "2026-12-30",
+  "fecha": "2026-12-31",
   "ia": "gemini",
   "modelo": "gemini-2.5-flash",
-  "valor_cartera": 24092.12,
-  "rentabilidad_pct": 20.46,
+  "valor_cartera": 24153.5,
+  "rentabilidad_pct": 20.77,
   "cash": 64.55000000000155,
   "posiciones": {
     "AAPL": {
@@ -77,24 +77,24 @@
   "operaciones": [],
   "indices": {
     "S&P 500": {
-      "valor": 7393.4,
-      "cambio_pct": -0.34
+      "valor": 7331.44,
+      "cambio_pct": -0.84
     },
     "NASDAQ": {
-      "valor": 24936.33,
-      "cambio_pct": -0.61
+      "valor": 24729.82,
+      "cambio_pct": -0.83
     },
     "EuroStoxx": {
-      "valor": 6290.64,
-      "cambio_pct": 0.79
+      "valor": 6296.88,
+      "cambio_pct": 0.1
     },
     "KOSPI": {
-      "valor": 5151.09,
-      "cambio_pct": 0.23
+      "valor": 5238.44,
+      "cambio_pct": 1.93
     },
     "Nikkei": {
-      "valor": 60984.58,
-      "cambio_pct": 1.73
+      "valor": 60755.81,
+      "cambio_pct": 1.35
     }
   },
   "valor_historico": [
@@ -762,6 +762,11 @@
       "fecha": "2026-12-30",
       "valor": 24092.12,
       "rentabilidad_pct": 20.46
+    },
+    {
+      "fecha": "2026-12-31",
+      "valor": 24153.5,
+      "rentabilidad_pct": 20.77
     }
   ]
 }
